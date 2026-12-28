@@ -47,3 +47,7 @@ Honors:
 [Description](https://sdl.gis.harvard.edu/internship-program)
 
 [Certificate](https://drive.google.com/file/d/1VXIN0rNZ3vcNQGJCKpXcf2A3_hv854lv/view?usp=drive_link)
+
+**6) Publication in "The Astronomical Journal" (2026)**
+
+[Download Paper](https://iopscience.iop.org/article/10.3847/1538-3881/aeaee4)
