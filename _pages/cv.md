@@ -11,7 +11,8 @@ redirect_from:
 
 Education
 ======
-**West High School**, Madison, WI, 2022-Present
+* **Yale College**, New Haven, CT, 2026-Present (Astrophysics major)
+* **West High School**, Madison, WI, 2022-2026
 
 Research Interests:
 ======
@@ -19,7 +20,9 @@ Astrophysics, Exoplanets
   
 Research Experience:
 ======
-* **05/2025 - Present: High School Researcher, Department of Astronomy, UW-Madison**
+* **2026 - Present: Undergraduate Researcher, Prof. Malena Rice's Group, Yale University**
+
+* **05/2025 - Present: Researcher, ExoDyn Research Group, Department of Astronomy, UW-Madison**
 {% comment %}
 <!-- * Performed a TTV Analysis & and confirmation for the TOI-1937Ab system utilizing data from Andrew Vanderburg.
   * Published with Alyssa Jankowski as the 5th author on a research paper in PASP.
